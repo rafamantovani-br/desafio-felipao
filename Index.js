@@ -1,4 +1,4 @@
-let nomedoHeroi = "Mantinho"
+let nomedoHeroi = " Mantinho "
 let quantidadeXP = 9000
 let nivelDoHeroi = ""
 
@@ -21,7 +21,8 @@ nivelDoHeroi = "Ferro"
 }else {
         nivelDoHeroi = "Radiante"
     }
-    console.log("O herói da programação cujo nome é " + nomedoHeroi + "está no nível " + nivelDoHeroi)
+    console.log("O herói da programação cujo nome é " + nomedoHeroi  +  "está no nível " + nivelDoHeroi)
+
 
         
 
